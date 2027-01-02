@@ -1,6 +1,6 @@
 # Builder runs on the build host's arch and cross-compiles for the target,
 # so no stage compiles under QEMU emulation.
-FROM --platform=$BUILDPLATFORM golang:1.27.4-bookworm
+FROM --platform=$BUILDPLATFORM golang:1.27.5-bookworm
 ARG TARGETOS TARGETARCH
 WORKDIR /app
 COPY . .
